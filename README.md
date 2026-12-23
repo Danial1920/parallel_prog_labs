@@ -18,8 +18,15 @@
 
 ## Сборка и тестирование
 
+Нужны компилятор C11 с Pthreads, Make и Python 3.10 или новее.
+
+Если репозитория ещё нет на компьютере, выполните в терминале следующие команды.
+
 ```sh
-cd lab1
-make
-make test
+git clone https://github.com/Danial1920/parallel_prog_labs.git
+cd parallel_prog_labs
+make -C lab1
+make -C lab1 test
 ```
+
+Если репозиторий уже скачан, откройте его корневую папку `parallel_prog_labs` и выполните последние две команды. Параметр `-C lab1` указывает Make на папку, где находится `Makefile`.
