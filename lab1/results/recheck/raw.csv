@@ -1,0 +1,833 @@
+program,variant,workload,threads,npoints,nbody_n,t_end,dt,input_file,initial_keys,key_space,operations,member_fraction,insert_fraction,delete_fraction,phase,repeat,run_order,elapsed_seconds,command,stdin,member_ops,insert_ops,delete_ops,member_hits,insert_successes,delete_successes,list_size
+nbody,direct,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,warmup,1,1,0.327965975,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,warmup,1,2,0.034311056,bin/pth_ll_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24706,258,243,2063
+nbody,pairs,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,warmup,1,3,0.012405157,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,1,25000,,,,,,,,,,,warmup,1,4,0.042536974,bin/mandelbrot 1 25000 --no-output,,,,,,,,
+nbody,direct,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,warmup,1,5,0.049329042,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,warmup,1,6,0.620471001,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,warmup,1,7,0.038788080,bin/pth_ll_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24680,257,248,2057
+rwlock,custom,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,warmup,1,8,0.035004139,bin/pth_ll_my_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24724,257,242,2063
+rwlock,pthread,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,warmup,1,9,0.100145102,bin/pth_ll_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19925,2540,2551,2037
+rwlock,custom,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,warmup,1,10,0.070652962,bin/pth_ll_my_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19884,2512,2515,2045
+rwlock,pthread,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,warmup,1,11,0.084059954,bin/pth_ll_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19945,2503,2525,2026
+nbody,direct,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,warmup,1,12,0.027997971,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,150000,8,150000,,,,,,,,,,,warmup,1,13,0.043283939,bin/mandelbrot 8 150000 --no-output,,,,,,,,
+nbody,pairs,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,warmup,1,14,0.040402889,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,warmup,1,15,0.099769115,bin/pth_ll_my_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19876,2535,2544,2039
+rwlock,custom,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,warmup,1,16,0.059117079,bin/pth_ll_my_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+mandelbrot,sampling,150000,1,150000,,,,,,,,,,,warmup,1,17,0.188966990,bin/mandelbrot 1 150000 --no-output,,,,,,,,
+nbody,direct,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,warmup,1,18,0.161544085,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,warmup,1,19,0.026026964,bin/pth_ll_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24726,257,242,2063
+mandelbrot,sampling,25000,8,25000,,,,,,,,,,,warmup,1,20,0.007927895,bin/mandelbrot 8 25000 --no-output,,,,,,,,
+rwlock,pthread,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,warmup,1,21,0.058931112,bin/pth_ll_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+mandelbrot,sampling,150000,2,150000,,,,,,,,,,,warmup,1,22,0.097136021,bin/mandelbrot 2 150000 --no-output,,,,,,,,
+nbody,direct,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,warmup,1,23,0.067192078,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,warmup,1,24,0.085611105,bin/pth_ll_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19869,2512,2519,2041
+rwlock,pthread,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,warmup,1,25,0.056519985,bin/pth_ll_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+nbody,pairs,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,warmup,1,26,0.192929983,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,warmup,1,27,0.087944984,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,warmup,1,28,0.012382030,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,warmup,1,29,0.065275908,bin/pth_ll_my_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19969,2500,2518,2030
+nbody,direct,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,warmup,1,30,0.035159111,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,warmup,1,31,0.378557920,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,2,25000,,,,,,,,,,,warmup,1,32,0.016524792,bin/mandelbrot 2 25000 --no-output,,,,,,,,
+rwlock,custom,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,warmup,1,33,0.043895006,bin/pth_ll_my_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24720,258,243,2063
+rwlock,custom,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,warmup,1,34,0.060458899,bin/pth_ll_my_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+mandelbrot,sampling,150000,4,150000,,,,,,,,,,,warmup,1,35,0.051465034,bin/mandelbrot 4 150000 --no-output,,,,,,,,
+nbody,direct,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,warmup,1,36,0.149368048,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,custom,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,warmup,1,37,0.039155960,bin/pth_ll_my_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24678,257,248,2057
+nbody,pairs,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,warmup,1,38,0.020793915,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,warmup,1,39,0.096231937,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,4,25000,,,,,,,,,,,warmup,1,40,0.008543015,bin/mandelbrot 4 25000 --no-output,,,,,,,,
+nbody,direct,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,1,41,0.067453146,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,150000,8,150000,,,,,,,,,,,measure,1,42,0.042294025,bin/mandelbrot 8 150000 --no-output,,,,,,,,
+mandelbrot,sampling,25000,1,25000,,,,,,,,,,,measure,1,43,0.032294035,bin/mandelbrot 1 25000 --no-output,,,,,,,,
+rwlock,custom,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,1,44,0.104171991,bin/pth_ll_my_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19858,2542,2549,2041
+rwlock,pthread,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,1,45,0.058739901,bin/pth_ll_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,custom,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,1,46,0.027575970,bin/pth_ll_my_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24717,257,242,2063
+nbody,direct,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,1,47,0.317674875,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,1,48,0.040087938,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,1,49,0.016566038,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,1,50,0.034782887,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,1,51,0.100895166,bin/pth_ll_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19959,2539,2549,2038
+rwlock,custom,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,1,52,0.059234142,bin/pth_ll_my_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,custom,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,1,53,0.057366848,bin/pth_ll_my_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+nbody,pairs,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,1,54,0.020834923,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,1,55,0.027905941,bin/pth_ll_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24730,257,242,2063
+mandelbrot,sampling,25000,2,25000,,,,,,,,,,,measure,1,56,0.016708136,bin/mandelbrot 2 25000 --no-output,,,,,,,,
+nbody,direct,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,1,57,0.169547081,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,25000,4,25000,,,,,,,,,,,measure,1,58,0.008589029,bin/mandelbrot 4 25000 --no-output,,,,,,,,
+rwlock,pthread,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,1,59,0.089882135,bin/pth_ll_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19964,2497,2521,2024
+mandelbrot,sampling,150000,2,150000,,,,,,,,,,,measure,1,60,0.097442865,bin/mandelbrot 2 150000 --no-output,,,,,,,,
+rwlock,custom,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,1,61,0.038980007,bin/pth_ll_my_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24681,257,248,2057
+nbody,pairs,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,1,62,0.377568960,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,1,63,0.058370113,bin/pth_ll_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,custom,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,1,64,0.071321011,bin/pth_ll_my_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19879,2512,2515,2045
+nbody,direct,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,1,65,0.136685848,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,1,66,0.612381935,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,1,67,0.038595915,bin/pth_ll_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24679,257,248,2057
+nbody,direct,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,1,68,0.018425941,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,1,69,0.091550827,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,1,70,0.028970957,bin/pth_ll_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24709,258,243,2063
+rwlock,custom,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,1,71,0.037111044,bin/pth_ll_my_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24723,258,243,2063
+rwlock,custom,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,1,72,0.071907997,bin/pth_ll_my_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19979,2490,2512,2026
+mandelbrot,sampling,150000,4,150000,,,,,,,,,,,measure,1,73,0.049907923,bin/mandelbrot 4 150000 --no-output,,,,,,,,
+rwlock,pthread,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,1,74,0.085047960,bin/pth_ll_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19869,2509,2515,2042
+mandelbrot,sampling,150000,1,150000,,,,,,,,,,,measure,1,75,0.190834045,bin/mandelbrot 1 150000 --no-output,,,,,,,,
+nbody,pairs,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,1,76,0.192941904,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,1,77,0.119982004,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,1,78,0.018918037,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,8,25000,,,,,,,,,,,measure,1,79,0.009831190,bin/mandelbrot 8 25000 --no-output,,,,,,,,
+nbody,pairs,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,1,80,0.015113115,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,4,25000,,,,,,,,,,,measure,2,81,0.009059906,bin/mandelbrot 4 25000 --no-output,,,,,,,,
+nbody,direct,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,2,82,0.615749121,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,2,83,0.078849077,bin/pth_ll_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19863,2512,2518,2042
+rwlock,custom,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,2,84,0.038648129,bin/pth_ll_my_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24681,257,248,2057
+nbody,pairs,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,2,85,0.378252029,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,2,86,0.105875015,bin/pth_ll_my_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19917,2541,2552,2037
+rwlock,custom,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,2,87,0.059355021,bin/pth_ll_my_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,pthread,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,2,88,0.057564020,bin/pth_ll_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,pthread,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,2,89,0.038065910,bin/pth_ll_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24679,257,248,2057
+rwlock,custom,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,2,90,0.038669109,bin/pth_ll_my_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24700,258,243,2063
+rwlock,pthread,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,2,91,0.089318037,bin/pth_ll_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19951,2498,2517,2029
+mandelbrot,sampling,150000,8,150000,,,,,,,,,,,measure,2,92,0.041003942,bin/mandelbrot 8 150000 --no-output,,,,,,,,
+nbody,pairs,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,2,93,0.011986971,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,2,94,0.067160130,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,2,95,0.029320002,bin/pth_ll_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24694,257,242,2063
+rwlock,pthread,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,2,96,0.101466894,bin/pth_ll_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19928,2538,2547,2039
+nbody,direct,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,2,97,0.016770124,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,2,98,0.346591949,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,2,99,0.016921997,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,2,100,0.145828962,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,2,101,0.059956074,bin/pth_ll_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,custom,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,2,102,0.028820038,bin/pth_ll_my_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24709,257,242,2063
+mandelbrot,sampling,25000,8,25000,,,,,,,,,,,measure,2,103,0.007063866,bin/mandelbrot 8 25000 --no-output,,,,,,,,
+mandelbrot,sampling,25000,1,25000,,,,,,,,,,,measure,2,104,0.032507896,bin/mandelbrot 1 25000 --no-output,,,,,,,,
+mandelbrot,sampling,150000,1,150000,,,,,,,,,,,measure,2,105,0.192466021,bin/mandelbrot 1 150000 --no-output,,,,,,,,
+mandelbrot,sampling,25000,2,25000,,,,,,,,,,,measure,2,106,0.017046928,bin/mandelbrot 2 25000 --no-output,,,,,,,,
+nbody,pairs,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,2,107,0.101599932,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,2,108,0.019224882,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,2,109,0.035057068,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,2,110,0.192909002,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,2,111,0.060701847,bin/pth_ll_my_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+mandelbrot,sampling,150000,4,150000,,,,,,,,,,,measure,2,112,0.053236961,bin/mandelbrot 4 150000 --no-output,,,,,,,,
+nbody,pairs,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,2,113,0.090183020,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,2,114,0.021306992,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,2,115,0.070207119,bin/pth_ll_my_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19880,2509,2514,2043
+nbody,pairs,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,2,116,0.039997101,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,2,117,0.164903879,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,150000,2,150000,,,,,,,,,,,measure,2,118,0.097568989,bin/mandelbrot 2 150000 --no-output,,,,,,,,
+rwlock,custom,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,2,119,0.073506832,bin/pth_ll_my_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19951,2494,2517,2025
+rwlock,pthread,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,2,120,0.025913954,bin/pth_ll_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24707,257,242,2063
+nbody,direct,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,3,121,0.017874002,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,3,122,0.012063980,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,4,25000,,,,,,,,,,,measure,3,123,0.008639097,bin/mandelbrot 4 25000 --no-output,,,,,,,,
+rwlock,custom,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,3,124,0.038893938,bin/pth_ll_my_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24679,257,248,2057
+mandelbrot,sampling,150000,1,150000,,,,,,,,,,,measure,3,125,0.191038132,bin/mandelbrot 1 150000 --no-output,,,,,,,,
+nbody,direct,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,3,126,0.018224001,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,3,127,0.098976851,bin/pth_ll_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19939,2543,2549,2042
+rwlock,pthread,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,3,128,0.059205055,bin/pth_ll_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+nbody,pairs,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,3,129,0.128922939,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,3,130,0.042103052,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,3,131,0.110636950,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,1,25000,,,,,,,,,,,measure,3,132,0.033460855,bin/mandelbrot 1 25000 --no-output,,,,,,,,
+rwlock,pthread,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,3,133,0.062160015,bin/pth_ll_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,custom,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,3,134,0.101756811,bin/pth_ll_my_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19824,2538,2551,2035
+nbody,direct,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,3,135,0.034723997,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,3,136,0.067427158,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,custom,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,3,137,0.027755976,bin/pth_ll_my_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24717,257,242,2063
+rwlock,pthread,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,3,138,0.030045986,bin/pth_ll_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24709,258,246,2060
+rwlock,custom,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,3,139,0.037295818,bin/pth_ll_my_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24711,258,243,2063
+rwlock,custom,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,3,140,0.059670925,bin/pth_ll_my_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+nbody,pairs,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,3,141,0.020864964,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,150000,8,150000,,,,,,,,,,,measure,3,142,0.040486813,bin/mandelbrot 8 150000 --no-output,,,,,,,,
+nbody,direct,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,3,143,0.316542864,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,25000,2,25000,,,,,,,,,,,measure,3,144,0.016617060,bin/mandelbrot 2 25000 --no-output,,,,,,,,
+nbody,direct,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,3,145,0.149690866,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,3,146,0.084724188,bin/pth_ll_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19886,2511,2516,2043
+mandelbrot,sampling,150000,4,150000,,,,,,,,,,,measure,3,147,0.050817013,bin/mandelbrot 4 150000 --no-output,,,,,,,,
+rwlock,custom,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,3,148,0.059678078,bin/pth_ll_my_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,pthread,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,3,149,0.091645002,bin/pth_ll_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19923,2499,2522,2025
+mandelbrot,sampling,150000,2,150000,,,,,,,,,,,measure,3,150,0.097645044,bin/mandelbrot 2 150000 --no-output,,,,,,,,
+nbody,pairs,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,3,151,0.193037987,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,3,152,0.012260914,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,8,25000,,,,,,,,,,,measure,3,153,0.007689953,bin/mandelbrot 8 25000 --no-output,,,,,,,,
+nbody,direct,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,3,154,0.231115818,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,3,155,0.038528919,bin/pth_ll_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24679,257,248,2057
+nbody,direct,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,3,156,0.616676092,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,3,157,0.026010990,bin/pth_ll_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24714,257,242,2063
+rwlock,custom,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,3,158,0.072559834,bin/pth_ll_my_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19869,2513,2517,2044
+rwlock,custom,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,3,159,0.073993206,bin/pth_ll_my_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19955,2496,2513,2031
+nbody,pairs,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,3,160,0.379926205,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,4,161,0.075155973,bin/pth_ll_my_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19953,2500,2517,2031
+rwlock,custom,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,4,162,0.039262056,bin/pth_ll_my_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24675,257,248,2057
+rwlock,pthread,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,4,163,0.059942007,bin/pth_ll_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,pthread,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,4,164,0.085287094,bin/pth_ll_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19869,2513,2517,2044
+rwlock,pthread,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,4,165,0.026724100,bin/pth_ll_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24712,257,242,2063
+nbody,direct,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,4,166,0.612807035,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,25000,2,25000,,,,,,,,,,,measure,4,167,0.016810894,bin/mandelbrot 2 25000 --no-output,,,,,,,,
+nbody,pairs,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,4,168,0.015007973,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,4,169,0.195089102,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,4,170,0.029695988,bin/pth_ll_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24680,255,242,2061
+rwlock,pthread,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,4,171,0.183212042,bin/pth_ll_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19966,2500,2521,2027
+rwlock,custom,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,4,172,0.066118956,bin/pth_ll_my_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24717,258,241,2065
+mandelbrot,sampling,25000,4,25000,,,,,,,,,,,measure,4,173,0.018117189,bin/mandelbrot 4 25000 --no-output,,,,,,,,
+rwlock,custom,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,4,174,0.077526093,bin/pth_ll_my_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19863,2510,2518,2040
+mandelbrot,sampling,150000,1,150000,,,,,,,,,,,measure,4,175,0.240875959,bin/mandelbrot 1 150000 --no-output,,,,,,,,
+rwlock,custom,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,4,176,0.118809938,bin/pth_ll_my_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19821,2533,2557,2024
+nbody,pairs,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,4,177,0.023888826,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,4,178,0.372029066,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,4,179,0.222275972,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,150000,2,150000,,,,,,,,,,,measure,4,180,0.105829000,bin/mandelbrot 2 150000 --no-output,,,,,,,,
+rwlock,pthread,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,4,181,0.066687107,bin/pth_ll_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,custom,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,4,182,0.066401958,bin/pth_ll_my_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,pthread,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,4,183,0.106422186,bin/pth_ll_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19958,2533,2540,2041
+nbody,direct,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,4,184,0.068535805,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,custom,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,4,185,0.042228937,bin/pth_ll_my_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24721,257,244,2061
+nbody,direct,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,4,186,0.035012007,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,4,187,0.093939066,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,4,188,0.117964983,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,8,25000,,,,,,,,,,,measure,4,189,0.007901192,bin/mandelbrot 8 25000 --no-output,,,,,,,,
+mandelbrot,sampling,150000,8,150000,,,,,,,,,,,measure,4,190,0.042445898,bin/mandelbrot 8 150000 --no-output,,,,,,,,
+nbody,direct,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,4,191,0.165910006,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,150000,4,150000,,,,,,,,,,,measure,4,192,0.059602022,bin/mandelbrot 4 150000 --no-output,,,,,,,,
+mandelbrot,sampling,25000,1,25000,,,,,,,,,,,measure,4,193,0.033303022,bin/mandelbrot 1 25000 --no-output,,,,,,,,
+nbody,direct,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,4,194,0.018732071,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,4,195,0.020686150,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,4,196,0.038734913,bin/pth_ll_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24680,257,248,2057
+rwlock,custom,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,4,197,0.060433865,bin/pth_ll_my_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+nbody,pairs,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,4,198,0.040529013,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,4,199,0.019520998,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,4,200,0.382907867,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,5,201,0.011646986,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,5,202,0.025774002,bin/pth_ll_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24719,257,242,2063
+rwlock,custom,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,5,203,0.038963079,bin/pth_ll_my_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24681,257,248,2057
+nbody,pairs,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,5,204,0.012046099,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,150000,4,150000,,,,,,,,,,,measure,5,205,0.050853014,bin/mandelbrot 4 150000 --no-output,,,,,,,,
+mandelbrot,sampling,150000,8,150000,,,,,,,,,,,measure,5,206,0.043848991,bin/mandelbrot 8 150000 --no-output,,,,,,,,
+mandelbrot,sampling,150000,2,150000,,,,,,,,,,,measure,5,207,0.097386837,bin/mandelbrot 2 150000 --no-output,,,,,,,,
+rwlock,pthread,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,5,208,0.085267067,bin/pth_ll_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19868,2507,2514,2041
+mandelbrot,sampling,25000,4,25000,,,,,,,,,,,measure,5,209,0.008409977,bin/mandelbrot 4 25000 --no-output,,,,,,,,
+nbody,direct,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,5,210,0.067343950,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,25000,8,25000,,,,,,,,,,,measure,5,211,0.007550955,bin/mandelbrot 8 25000 --no-output,,,,,,,,
+mandelbrot,sampling,25000,2,25000,,,,,,,,,,,measure,5,212,0.016391993,bin/mandelbrot 2 25000 --no-output,,,,,,,,
+rwlock,custom,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,5,213,0.040537834,bin/pth_ll_my_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24728,258,243,2063
+rwlock,pthread,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,5,214,0.029755116,bin/pth_ll_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24675,258,246,2060
+nbody,pairs,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,5,215,0.043601990,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,5,216,0.381852865,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,5,217,0.059844971,bin/pth_ll_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+nbody,pairs,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,5,218,0.090218067,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,5,219,0.172549009,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,5,220,0.193284035,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,5,221,0.059211969,bin/pth_ll_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,pthread,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,5,222,0.038447857,bin/pth_ll_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24678,257,248,2057
+nbody,direct,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,5,223,0.016670942,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,5,224,0.141540051,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,custom,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,5,225,0.059779167,bin/pth_ll_my_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,pthread,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,5,226,0.092111111,bin/pth_ll_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19969,2499,2514,2033
+rwlock,custom,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,5,227,0.070944071,bin/pth_ll_my_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19873,2508,2514,2042
+nbody,pairs,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,5,228,0.111119986,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,5,229,0.059455156,bin/pth_ll_my_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,custom,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,5,230,0.112232924,bin/pth_ll_my_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19888,2535,2543,2040
+rwlock,pthread,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,5,231,0.101087093,bin/pth_ll_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19922,2540,2551,2037
+rwlock,custom,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,5,232,0.075535059,bin/pth_ll_my_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19987,2498,2513,2033
+nbody,direct,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,5,233,0.034520149,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,25000,1,25000,,,,,,,,,,,measure,5,234,0.032313108,bin/mandelbrot 1 25000 --no-output,,,,,,,,
+nbody,direct,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,5,235,0.018369913,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,5,236,0.610795975,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,5,237,0.020877123,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,5,238,0.314683914,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,custom,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,5,239,0.027486086,bin/pth_ll_my_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24722,257,242,2063
+mandelbrot,sampling,150000,1,150000,,,,,,,,,,,measure,5,240,0.190456152,bin/mandelbrot 1 150000 --no-output,,,,,,,,
+nbody,direct,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,6,241,0.034610987,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,25000,1,25000,,,,,,,,,,,measure,6,242,0.032279968,bin/mandelbrot 1 25000 --no-output,,,,,,,,
+nbody,pairs,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,6,243,0.020781994,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,150000,4,150000,,,,,,,,,,,measure,6,244,0.049973011,bin/mandelbrot 4 150000 --no-output,,,,,,,,
+mandelbrot,sampling,25000,2,25000,,,,,,,,,,,measure,6,245,0.016411066,bin/mandelbrot 2 25000 --no-output,,,,,,,,
+rwlock,pthread,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,6,246,0.090387106,bin/pth_ll_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19993,2500,2518,2030
+rwlock,pthread,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,6,247,0.038326025,bin/pth_ll_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24678,257,248,2057
+rwlock,pthread,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,6,248,0.058881044,bin/pth_ll_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,custom,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,6,249,0.027359009,bin/pth_ll_my_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24715,257,242,2063
+mandelbrot,sampling,150000,8,150000,,,,,,,,,,,measure,6,250,0.037976027,bin/mandelbrot 8 150000 --no-output,,,,,,,,
+nbody,pairs,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,6,251,0.095113993,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,6,252,0.191958189,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,6,253,0.059307098,bin/pth_ll_my_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+nbody,direct,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,6,254,0.143823147,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,150000,2,150000,,,,,,,,,,,measure,6,255,0.097383976,bin/mandelbrot 2 150000 --no-output,,,,,,,,
+rwlock,pthread,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,6,256,0.029286861,bin/pth_ll_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24688,258,242,2064
+nbody,direct,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,6,257,0.067470789,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,6,258,0.058691978,bin/pth_ll_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+nbody,direct,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,6,259,0.611895084,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,direct,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,6,260,0.311072111,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,6,261,0.012389183,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,6,262,0.073461056,bin/pth_ll_my_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19965,2500,2517,2031
+rwlock,custom,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,6,263,0.071544170,bin/pth_ll_my_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19884,2516,2520,2044
+mandelbrot,sampling,150000,1,150000,,,,,,,,,,,measure,6,264,0.192027807,bin/mandelbrot 1 150000 --no-output,,,,,,,,
+nbody,direct,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,6,265,0.017156124,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,6,266,0.040337086,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,direct,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,6,267,0.164687872,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,custom,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,6,268,0.059547901,bin/pth_ll_my_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+nbody,direct,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,6,269,0.018272161,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,6,270,0.101485014,bin/pth_ll_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19957,2541,2548,2041
+mandelbrot,sampling,25000,4,25000,,,,,,,,,,,measure,6,271,0.008422136,bin/mandelbrot 4 25000 --no-output,,,,,,,,
+nbody,pairs,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,6,272,0.089226007,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,pthread,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,6,273,0.025498867,bin/pth_ll_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24714,257,242,2063
+rwlock,custom,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,6,274,0.038687944,bin/pth_ll_my_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24680,257,248,2057
+rwlock,custom,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,6,275,0.038425922,bin/pth_ll_my_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24703,258,243,2063
+nbody,pairs,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,6,276,0.011365175,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,6,277,0.376446962,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,8,25000,,,,,,,,,,,measure,6,278,0.006937981,bin/mandelbrot 8 25000 --no-output,,,,,,,,
+rwlock,pthread,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,6,279,0.086441040,bin/pth_ll_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19869,2511,2518,2041
+rwlock,custom,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,6,280,0.099736929,bin/pth_ll_my_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19859,2537,2539,2046
+nbody,direct,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,7,281,0.018933058,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,4,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,7,282,0.011412144,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,7,283,0.096731186,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,150000,8,150000,,,,,,,,,,,measure,7,284,0.040260077,bin/mandelbrot 8 150000 --no-output,,,,,,,,
+rwlock,pthread,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,7,285,0.038614035,bin/pth_ll_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24679,257,248,2057
+rwlock,custom,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,7,286,0.074154139,bin/pth_ll_my_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19981,2492,2512,2028
+nbody,direct,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,7,287,0.611163139,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,7,288,0.028736115,bin/pth_ll_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24714,258,243,2063
+mandelbrot,sampling,25000,1,25000,,,,,,,,,,,measure,7,289,0.032263994,bin/mandelbrot 1 25000 --no-output,,,,,,,,
+mandelbrot,sampling,150000,4,150000,,,,,,,,,,,measure,7,290,0.050618172,bin/mandelbrot 4 150000 --no-output,,,,,,,,
+rwlock,custom,read-heavy,2,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,7,291,0.038790941,bin/pth_ll_my_rwl 2,"2048
+50000
+0.98
+0.01
+",48980,539,481,24679,257,248,2057
+nbody,direct,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,7,292,0.310896873,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,1536,2,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,7,293,0.193059921,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+mandelbrot,sampling,25000,4,25000,,,,,,,,,,,measure,7,294,0.008443117,bin/mandelbrot 4 25000 --no-output,,,,,,,,
+mandelbrot,sampling,25000,2,25000,,,,,,,,,,,measure,7,295,0.016360998,bin/mandelbrot 2 25000 --no-output,,,,,,,,
+rwlock,pthread,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,7,296,0.058965206,bin/pth_ll_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+nbody,direct,1536,4,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,7,297,0.161235094,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 4 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,custom,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,7,298,0.059113026,bin/pth_ll_my_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,pthread,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,7,299,0.102644920,bin/pth_ll_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19934,2536,2546,2038
+nbody,direct,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,7,300,0.135985851,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+mandelbrot,sampling,150000,1,150000,,,,,,,,,,,measure,7,301,0.190479994,bin/mandelbrot 1 150000 --no-output,,,,,,,,
+rwlock,pthread,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,7,302,0.085672140,bin/pth_ll_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19872,2510,2516,2042
+rwlock,pthread,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,7,303,0.025592089,bin/pth_ll_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24718,257,242,2063
+mandelbrot,sampling,25000,8,25000,,,,,,,,,,,measure,7,304,0.007008076,bin/mandelbrot 8 25000 --no-output,,,,,,,,
+rwlock,custom,read-heavy,4,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,7,305,0.027589083,bin/pth_ll_my_rwl 4,"2048
+50000
+0.98
+0.01
+",48980,539,481,24715,257,242,2063
+mandelbrot,sampling,150000,2,150000,,,,,,,,,,,measure,7,306,0.097214937,bin/mandelbrot 2 150000 --no-output,,,,,,,,
+nbody,pairs,1536,1,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,7,307,0.378426790,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+rwlock,custom,read-heavy,8,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,7,308,0.044099092,bin/pth_ll_my_rwl 8,"2048
+50000
+0.98
+0.01
+",48980,539,481,24700,257,243,2062
+nbody,direct,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,7,309,0.018105030,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,custom,read-heavy,1,,,,,,2048,4096,50000,0.98,0.01,0.01,measure,7,310,0.059777021,bin/pth_ll_my_rwl 1,"2048
+50000
+0.98
+0.01
+",48980,539,481,24559,261,247,2062
+rwlock,pthread,mixed,4,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,7,311,0.090078115,bin/pth_ll_rwl 4,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19961,2498,2517,2029
+nbody,direct,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,7,312,0.067370892,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method direct --no-output,,,,,,,,
+rwlock,pthread,mixed,1,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,7,313,0.058963060,bin/pth_ll_rwl 1,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19781,2515,2526,2037
+rwlock,custom,mixed,8,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,7,314,0.104207993,bin/pth_ll_my_rwl 8,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19906,2539,2550,2037
+rwlock,custom,mixed,2,,,,,,2048,4096,50000,0.80,0.10,0.10,measure,7,315,0.071712971,bin/pth_ll_my_rwl 2,"2048
+50000
+0.80
+0.10
+",40070,4865,5065,19881,2513,2515,2046
+nbody,direct,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,7,316,0.034599066,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method direct --no-output,,,,,,,,
+nbody,pairs,512,2,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,7,317,0.020884037,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 2 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,512,1,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,7,318,0.040271997,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 1 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,1536,8,,1536,0.64,0.01,results/recheck/inputs/nbody_1536.txt,,,,,,,measure,7,319,0.087523937,bin/nbody 0.64 results/recheck/inputs/nbody_1536.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,
+nbody,pairs,512,8,,512,0.64,0.01,results/recheck/inputs/nbody_512.txt,,,,,,,measure,7,320,0.011874914,bin/nbody 0.64 results/recheck/inputs/nbody_512.txt --threads 8 --dt 0.01 --method pairs --no-output,,,,,,,,

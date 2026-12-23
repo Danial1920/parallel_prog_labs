@@ -1,0 +1,6 @@
+machdep.cpu.brand_string: Apple M3
+hw.physicalcpu: 8
+hw.logicalcpu: 8
+hw.memsize: 8589934592
+hw.perflevel0.physicalcpu: 4
+hw.perflevel1.physicalcpu: 4

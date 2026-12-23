@@ -1,0 +1,36 @@
+{
+  "started_at_utc": "2026-12-23T13:38:13.146282+00:00",
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "architecture": "arm64",
+  "os": "15.6.1",
+  "hardware": {
+    "machdep.cpu.brand_string": "Apple M3",
+    "hw.physicalcpu": "8",
+    "hw.logicalcpu": "8",
+    "hw.memsize": "8589934592",
+    "hw.perflevel0.physicalcpu": "4",
+    "hw.perflevel1.physicalcpu": "4"
+  },
+  "hardware_source": "sysctl.txt",
+  "python": "3.14.2",
+  "working_directory": "lab1/",
+  "warmups": 1,
+  "repetitions": 7,
+  "threads": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "smoke": false,
+  "order_seed": 43,
+  "nbody_input_seed": 1,
+  "rwlock_initial_seed": 1,
+  "rwlock_operations_seed": 2,
+  "rwlock_key_space": "Ключи в [0, key_space), один начальный ключ в каждом равном по возможности интервале",
+  "timer": "GET_TIME (gettimeofday), перед первым pthread_create и после последнего pthread_join",
+  "csv_output_during_measurement": false,
+  "build_command": "make -B BIN_DIR=bin CFLAGS=-O3 SANITIZE= all",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin",
+  "finished_at_utc": "2026-12-23T13:38:45.232771+00:00"
+}

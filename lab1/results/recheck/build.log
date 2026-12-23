@@ -1,0 +1,8 @@
+make -B BIN_DIR=bin CFLAGS=-O3 SANITIZE= all
+mkdir -p "bin"
+cc  -Icommon -D_XOPEN_SOURCE=700 -O3 -std=c11 -Wall -Wextra -Wpedantic -pthread  -ffp-contract=off mandelbrot/mandelbrot.c -o "bin/mandelbrot"   -lm
+cc  -Icommon -D_XOPEN_SOURCE=700 -O3 -std=c11 -Wall -Wextra -Wpedantic -pthread  nbody/nbody.c -o "bin/nbody"   -lm
+cc  -Icommon -D_XOPEN_SOURCE=700 -O3 -std=c11 -Wall -Wextra -Wpedantic -pthread  rwlock/pth_ll_rwl.c common/my_rand.c -o "bin/pth_ll_rwl"   -lm
+cc  -Icommon -D_XOPEN_SOURCE=700 -O3 -std=c11 -Wall -Wextra -Wpedantic -pthread  -DMY_RWLOCK rwlock/pth_ll_rwl.c rwlock/my_rwlock.c common/my_rand.c -o "bin/pth_ll_my_rwl"   -lm
+cc  -Icommon -D_XOPEN_SOURCE=700 -O3 -std=c11 -Wall -Wextra -Wpedantic -pthread  -ffp-contract=off mandelbrot/test_points.c -o "bin/test_mandelbrot_points"   -lm
+cc  -Icommon -D_XOPEN_SOURCE=700 -O3 -std=c11 -Wall -Wextra -Wpedantic -pthread  rwlock/test_rwlock.c rwlock/my_rwlock.c -o "bin/test_rwlock"   -lm
